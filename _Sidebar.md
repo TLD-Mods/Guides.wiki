@@ -1,5 +1,5 @@
 ### Modding with ModComponent:
-- [Introduction](https://github.com/TLD-Mods/Guides/wiki/MC-Introduction)
+- [Introduction](MC-Introduction)
 - Building asset bundles
 - Components
 - Behaviours
@@ -15,6 +15,6 @@
 - Using custom asset bundles
 
 ### Lists:
-- Scenes
+- [Scenes](Scene-list)
 - Vanilla gear items
 - Modded gear items
