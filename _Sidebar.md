@@ -13,8 +13,3 @@
 - Setting up VS project
 - Harmony patching
 - Using custom asset bundles
-
-### Lists:
-- [Scenes](Scene-list)
-- Vanilla gear items
-- Modded gear items
