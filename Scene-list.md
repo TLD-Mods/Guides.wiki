@@ -139,6 +139,60 @@
 ## Transitions
 | Console Name | Ingame Name | Hint |
 | --- | --- | --- |
+| `BlackrockTransitionZone` | **Keeper's Pass North** | BlackrockTransitionZone |
+| `Dam` | **Upper Dam** | TransitionMLtoPV |
+| `DamCaveTransitionZone` | **Cave System** | TransitionMLtoPV |
+| `DamRiverTransitionZoneB` | **Winding River** | TransitionMLtoPV |
+| `DamTransitionZone` | **Lower Dam** | TransitionMLtoPV |
+| `HighwayMineTransitionZone` | **No.3 Coal Mine** | TransitionCHtoDP |
+| `HighwayTransitionZone` | **Crumbling Highway** | TransitionCHtoDP |
+| `MineTransitionZone` | **Abandoned Mine** | TransitionCHtoPV |
+| `RavineTransitionZone` | **Ravine** | TransitionMLtoCH |
+| `RiverValleyTransitionCave` | **Cave** | MountainTownRegion |
+| `TrailerE` | **Trailer** | CanyonRoadTransitionZone |
+
+## Generic
+| Console Name | Ingame Name | Hint |
+| --- | --- | --- |
+| `BunkerA` | **Bunker Alpha** |  |
+| `BunkerB` | **Bunker Beta** |  |
+| `BunkerC` | **Bunker Gamma** |  |
+| `BunkerXL` | **Bunker Omega** |  |
+| `CoastalHouseA` | **Coastal House** |  |
+| `CoastalHouseB` | **Coastal House** |  |
+| `CoastalHouseC` | **Coastal House** |  |
+| `CoastalHouseD` | **Coastal House** |  |
+| `CoastalHouseE` | **Coastal House** |  |
+| `CoastalHouseF` | **Coastal House** |  |
+| `CoastalHouseH` | **Coastal House** |  |
+| `FishingCabinA` | **Fishing Cabin** |  |
+| `FishingCabinC` | **Fishing Cabin** |  |
+| `FishingCabinD` | **Fishing Cabin** |  |
+| `HouseBasementC` | **Basement** |  |
+| `LakeCabinA` | **Cabin** |  |
+| `LakeCabinB` | **Cabin** |  |
+| `LakeCabinC` | **Cabin** |  |
+| `LakeCabinD` | **Cabin** |  |
+| `LakeCabinE` | **Cabin** |  |
+| `LakeCabinF` | **Cabin** |  |
+| `PrepperCacheA` | **Prepper Cache** |  |
+| `PrepperCacheAEmpty` | **Prepper's Abandoned Cache** |  |
+| `PrepperCacheB` | **Prepper Cache** |  |
+| `PrepperCacheBEmpty` | **Prepper's Abandoned Cache** |  |
+| `PrepperCacheBInterloper` | **Prepper's Abandoned Cache** |  |
+| `PrepperCacheC` | **Prepper Cache** |  |
+| `PrepperCacheCEmpty` | **Prepper's Abandoned Cache** |  |
+| `PrepperCacheD` | **Prepper Cache** |  |
+| `PrepperCacheDEmpty` | **Prepper's Abandoned Cache** |  |
+| `PrepperCacheE` | **Prepper Cache** |  |
+| `PrepperCacheEEmpty` | **Prepper's Abandoned Cache** |  |
+| `PrepperCacheF` | **Prepper Cache** |  |
+| `PrepperCacheFEmpty` | **Prepper's Abandoned Cache** |  |
+| `TrailerA` | **Trailer** |  |
+| `TrailerB` | **Trailer** |  |
+| `TrailerC` | **Trailer** |  |
+| `TrailerD` | **Trailer** |  |
+| `TrailerSShape` | **Trailer** |  |
 
 
 ## DLC
